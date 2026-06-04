@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <style>
+            body {
+                text-align: center;
+            }
+            header {
+                font-size: large;
+                text-decoration: underline;
+                color: darkblue;
+            }
+            main {
+                font-size: medium;
+            }
+            form {
+                display: inline-block;
+                text-align: left;
+            }
+        </style>
+        <title>registration page</title>
+    </head>
+    <body>
+        <header>
+            <h1>Registration Page</h1>
+        </header>
+        <main>
+            <p>Welcome to the registration page. </p>
+        <form>
+            <label for="name"></label>NAME:</label>
+            <input name="Full name" type="text" id="name"><br>
+            <label for="date_of_birth">DATE OF BIRTH:</label>
+            <input name="date of birth" type="date" id="date_of_birth"><br>
+            <label for="email">EMAIL:</label>
+            <input name="email" type="email" id="email"><br>
+            <label for="password">PASSWORD:</label>
+            <input name="password" type="password" id="password"><br>
+            <label for="confirm_password">CONFIRM PASSWORD:</label>
+            <input name="confirm password" type="password" id="confirm_password"><br>
+            <button>Register</button>
+        </form>
+        </main>
+        <script>
+            document.querySelector("button").addEventListener("click", function(event) {
+                event.preventDefault();
+                let name=document.querySelector('#name').value;
+                let email=document.querySelector('#email').value;
+                let password=document.querySelector('#password').value;
+                if (name ===''|| email ===''|| password ==='') {
+                    alert("Please fill in all fields.");
+                } else {
+                    alert("Registration successful!");
+                }
+            });
+
+        </script>
+        </body>
+        
+    
